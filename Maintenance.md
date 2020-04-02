@@ -16,9 +16,9 @@ http://127.0.0.1:8000/admin/
 
 1. データのエクスポート
 変更が必要なデータについて、管理ページで以下のように操作して、CSVファイルをエクスポートする。
-<img src ="https://github.com/jocv-thai/pleethai/wiki/images/db/export/01.png" alt="export 01" width="300">
-<img src ="https://github.com/jocv-thai/pleethai/wiki/images/db/export/02.png" alt="export 02" width="300">
-<img src ="https://github.com/jocv-thai/pleethai/wiki/images/db/export/03.png" alt="export 03" width="300">
+<img src ="https://github.com/jocv-thai/pleethai/wiki/images/db/export/01.png" alt="export 01" width="250">
+<img src ="https://github.com/jocv-thai/pleethai/wiki/images/db/export/02.png" alt="export 02" width="250">
+<img src ="https://github.com/jocv-thai/pleethai/wiki/images/db/export/03.png" alt="export 03" width="250">
 
 
 2. データを追加、変更
