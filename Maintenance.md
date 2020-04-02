@@ -11,11 +11,10 @@ http://127.0.0.1:8000/admin/
 
 
 ### 2. データの追加、変更
-この手順では、現在システムに登録されているデータを取得(エクスポート)し、内容を追加変更してシステムに登録しなおすためのデータを作成する。
+この手順では、現在システムに登録されているデータを取得(エクスポート)し、内容を追加変更する。
 既に登録用のデータが存在している場合（サンプルデータなど）は、次の手順に進む。
 
-1. データのエクスポート
-変更が必要なデータについて、管理ページで以下のように操作して、CSVファイルをエクスポートする。
+1. 変更が必要なデータについて、管理ページで以下のように操作して、CSVファイルをエクスポートする。
 <img src ="https://github.com/jocv-thai/pleethai/wiki/images/db/export/01.png" alt="export 01" width="250">
  → 
 <img src ="https://github.com/jocv-thai/pleethai/wiki/images/db/export/02.png" alt="export 02" width="250">
@@ -23,23 +22,36 @@ http://127.0.0.1:8000/admin/
 <img src ="https://github.com/jocv-thai/pleethai/wiki/images/db/export/03.png" alt="export 03" width="250">
 
 
-2. データを追加、変更
-エクスポートしたCSVファイルを編集する。
+2. エクスポートしたCSVファイルを編集する。
 データの各項目については、[Database](Database)を参照。
 
 
 ### 3. データの登録
-以下の手順で、用意したデータを登録(インポート)する。
-変更がないテーブルについては、スキップしてよい。
+以下の順序で、用意したデータを登録(インポート)する。
+変更がないテーブルについては、登録をスキップしてよい。
 
 1. Tagテーブル登録
+<img src ="https://github.com/jocv-thai/pleethai/wiki/images/db/import/01.png" alt="import 01" width="250">
+ → 
+<img src ="https://github.com/jocv-thai/pleethai/wiki/images/db/import/02.png" alt="import 02" width="250">
+ → 
+<img src ="https://github.com/jocv-thai/pleethai/wiki/images/db/import/03.png" alt="import 03" width="250">
 
 
 2. WordClassテーブル登録
+    * 上記と同じようにデータを登録する。
+
 3. Wordテーブル登録
+    * 上記と同じようにデータを登録する。
+
 4. 内部データ更新 (Update_Sys_Word_Tablesを実行)
+<img src ="https://github.com/jocv-thai/pleethai/wiki/images/db/update_sys/01.png" alt="Update_Sys_Word_Tables 01" width="250">
+
 5. Exampleテーブル登録
+    * 上記と同じようにデータを登録する。
+
 6. Constituentsテーブル登録
+    * 上記と同じようにデータを登録する。
 
 
 ## 単語・例文リクエスト対応
