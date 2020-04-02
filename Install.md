@@ -41,12 +41,8 @@ python manage.py runserver
 
 
 ## 7. DBデータの登録
-以下の手順でデータを登録する。
-データの詳細は、[Database説明](Database)を参照。
+[単語・例文追加変更](Mainteinance#user-content-単語例文追加変更)の手順に従い、データを登録する。
 
-1. Tagテーブル登録
-2. WordClassテーブル登録
-3. Wordテーブル登録
-4. 内部データ更新 (Update_Sys_Word_Tablesを実行)
-5. Exampleテーブル登録
-6. Constituentsテーブル登録
+* 登録する各データの詳細は、[Database](Database)を参照
+* [サンプルデータ](https://drive.google.com/open?id=1AuRX2f7LATfLzXgWiI3-wmAbNUo3tt8o)
+
