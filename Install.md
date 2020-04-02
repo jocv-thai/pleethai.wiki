@@ -22,12 +22,18 @@ cd pleethai
 pip install -r requirements.txt
 ````
 
-## 4. DBの構築
+## 4. 管理ユーザの作成
+````
+python manage.py createsuperuser
+````
+※コマンドプロンプトに従ってユーザ名、パスワードを入力する。
+
+## 5. DBの構築
 ````
 python manage.py migrate
 ````
 
-## 5. システム起動
+## 6. システム起動
 ### 開発環境
 ````
 python manage.py runserver
