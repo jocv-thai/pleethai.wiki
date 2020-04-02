@@ -23,10 +23,14 @@ pip install -r requirements.txt
 ````
 
 ## 4. DBの構築
-
+````
+python manage.py migrate
+````
 
 ## 5. システム起動
+### 開発環境
 ````
 python manage.py runserver
 ````
+ブラウザで`http://127.0.0.1:8000/`にアクセスすることで、画面表示できる。
 
