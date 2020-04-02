@@ -1,5 +1,4 @@
-* インストール
-(Installation)
+* [インストール (Installation)](install)
 * 使用方法
 (How to use)
 * メンテナンス
