@@ -1,7 +1,5 @@
 ### 概要 (Overview)
 * [インストール (Install)](Install)
-* 使用方法
-(How to use)
 * [メンテナンス (Maintenance)](Maintenance)
 
 ***
