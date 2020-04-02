@@ -13,3 +13,8 @@
 | Tagged item  | タグを使用するためのパッケージ（Django-Taggit）に、Tagテーブルをタグと認識させるためのテーブル。 |  |
 | Sys word japanese | Wordテーブルを分解して、1つの日本語単語を1レコードで表現したもの。 | 日本語表現、品詞、タグ、Google検索ヒット数など |
 | Sys word thai     | Wordテーブルを分解して、単語のタイ語の意味1つを1レコードで表現したもの | タイ語/英語表現、日本語(Sys word japanese)のID |
+
+
+## ER図
+
+TODO
