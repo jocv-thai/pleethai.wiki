@@ -39,3 +39,14 @@ python manage.py runserver
 ````
 ブラウザで`http://127.0.0.1:8000/`にアクセスすることで、画面表示できる。
 
+
+## 7. DBデータの登録
+以下の手順でデータを登録する。
+データの詳細は、[Database説明](Database)を参照。
+
+1. Tagテーブル登録
+2. WordClassテーブル登録
+3. Wordテーブル登録
+4. 内部データ更新 (Update_Sys_Word_Tablesを実行)
+5. Exampleテーブル登録
+6. Constituentsテーブル登録
