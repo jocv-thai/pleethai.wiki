@@ -14,11 +14,22 @@ http://127.0.0.1:8000/admin/
 この手順では、現在システムに登録されているデータを取得(エクスポート)し、内容を追加変更してシステムに登録しなおすためのデータを作成する。
 既に登録用のデータが存在している場合（サンプルデータなど）は、次の手順に進む。
 
-![export 01](images\db\export\01.png)
-![export 02](images\db\export\02.png)
-![export 03](images\db\export\03.png)
+1. データのエクスポート
+変更が必要なデータについて、管理ページで以下のように操作して、CSVファイルをエクスポートする。
+<img src ="https://github.com/jocv-thai/pleethai/wiki/images/db/export/01.png" alt="export 01" width="300">
+<img src ="https://github.com/jocv-thai/pleethai/wiki/images/db/export/02.png" alt="export 02" width="300">
+<img src ="https://github.com/jocv-thai/pleethai/wiki/images/db/export/03.png" alt="export 03" width="300">
+
+
+2. データを追加、変更
+エクスポートしたCSVファイルを編集する。
+データの各項目については、[Database](Database)を参照。
+
 
 ### 3. データの登録
+以下の手順で、用意したデータを登録(インポート)する。
+変更がないテーブルについては、スキップしてよい。
+
 1. Tagテーブル登録
 
 
