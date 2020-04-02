@@ -44,5 +44,5 @@ python manage.py runserver
 [単語・例文追加、変更](Maintenance#user-content-単語例文追加変更)の手順に従い、データを登録する。
 
 * 登録する各データの詳細は、[Database](Database)を参照
-* [サンプルデータ](https://drive.google.com/open?id=1AuRX2f7LATfLzXgWiI3-wmAbNUo3tt8o)
+* [動作確認用サンプルデータ](https://drive.google.com/open?id=1AuRX2f7LATfLzXgWiI3-wmAbNUo3tt8o)
 
