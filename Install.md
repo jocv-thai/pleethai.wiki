@@ -1,6 +1,4 @@
-# 本番環境
+- Production Environment(本番環境用)
+  - **To Be Determined**
 
-* **To Be Determined**
-
-# 開発環境
-* [開発環境インストール](Development-Install)
+- [Development Environment(開発環境用)](Development-Install)
