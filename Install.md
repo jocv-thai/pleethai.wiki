@@ -1,3 +1,8 @@
+
+# 本番環境
+- To Be Determined
+
+# 開発環境
 ## 1. 必須ソフトウェアのインストール
 以下をインストール(詳細は省略)
 * Python
@@ -33,7 +38,6 @@ python manage.py createsuperuser
 ※コマンドプロンプトに従ってユーザ名、パスワードを入力する。
 
 ## 6. システム起動
-### 開発環境
 ````
 python manage.py runserver
 ````
