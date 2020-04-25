@@ -1,2 +1,2 @@
-- [単語・例文リクエスト受領時の対応](Request-Recieved)
+- [単語・例文リクエスト受領時の対応](Request-Received)
 - [単語・例文追加、変更](Data-Edit)
