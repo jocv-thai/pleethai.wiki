@@ -1,3 +1,7 @@
+*English version is [here](Development-Install_eng)*
+
+***
+
 # 開発環境インストール
 ## 1. 必須ソフトウェアのインストール
 以下をインストール(詳細は省略)
